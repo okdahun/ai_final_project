@@ -54,3 +54,4 @@ pytest -v
 ```
 
 (테스트 ○개. 무엇을 막는 테스트인지는 `test_project.py` 의 함수 이름을 보세요.)
+# ai_final_project
